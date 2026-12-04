@@ -1,5 +1,7 @@
 <!-- Profile README for github.com/aqsaishtiaq19/aqsaishtiaq19 -->
 
+<div align="center">
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:000000,45:2E1065,100:7C3AED&text=Aqsa%20Ishtiaq&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=MERN%20Stack%20Developer%20%C2%B7%20Lahore%2C%20Pakistan&descSize=20&descAlignY=58" alt="Aqsa Ishtiaq banner" width="100%" />
 
